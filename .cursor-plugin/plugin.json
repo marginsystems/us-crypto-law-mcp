@@ -1,0 +1,15 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "us-crypto-law",
+  "displayName": "US Crypto Law",
+  "publisher": "marginsystems",
+  "version": "1.0.0",
+  "description": "MCP server: how far each US crypto bill got, what agencies have proposed or ordered, and what states say about bitcoin ATMs and reserves, from official documents.",
+  "author": {
+    "name": "Margin Systems",
+    "url": "https://bitcoinnews.us"
+  },
+  "homepage": "https://bitcoinnews.us/tools/us-crypto-law-tracker",
+  "repository": "https://github.com/marginsystems/us-crypto-law-mcp",
+  "license": "MIT"
+}

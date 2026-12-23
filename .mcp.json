@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "us-crypto-law": {
+      "type": "http",
+      "url": "https://bitcoinnews.us/mcp"
+    }
+  }
+}

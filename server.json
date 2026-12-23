@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marginsystems/us-crypto-law",
+  "title": "US Crypto Law by Bitcoin News US",
+  "description": "Is it law yet? US crypto bills, laws and agency rules with their status, dates and official links.",
+  "websiteUrl": "https://bitcoinnews.us/tools/us-crypto-law-tracker",
+  "icons": [
+    {
+      "src": "https://bitcoinnews.us/bitcoinnews-android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/marginsystems/us-crypto-law-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bitcoinnews.us/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "us-crypto-law-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "US_CRYPTO_LAW_MCP_URL",
+          "description": "Another MCP address (default: https://bitcoinnews.us/mcp)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

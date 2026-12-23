@@ -1,0 +1,28 @@
+{
+  "name": "us-crypto-law-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.marginsystems/us-crypto-law",
+  "description": "MCP server: how far each US crypto bill got, what agencies have proposed or ordered, and what states say about bitcoin ATMs and reserves, from official documents.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Margin Systems",
+  "homepage": "https://bitcoinnews.us/tools/us-crypto-law-tracker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marginsystems/us-crypto-law-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marginsystems/us-crypto-law-mcp/issues"
+  },
+  "bin": {
+    "us-crypto-law-mcp": "bin/us-crypto-law-mcp.mjs"
+  },
+  "files": ["bin", "src", "server.json"],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "crypto-law", "congress", "legislation", "bitcoin", "stablecoins", "regulation", "sec", "cftc"],
+  "scripts": {
+    "test": "node --test"
+  }
+}
